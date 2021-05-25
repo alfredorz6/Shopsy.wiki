@@ -21,6 +21,7 @@
 | `id`          | integer  | not null, primary key          |
 | `name`        | string   | not null, indexed              |
 | `description` | string   | not null                       |
+| `num_sales`   | integer  |                                |
 | `owner_id`    | integer  | not null, indexed, foreign key |
 | `created_at`  | datetime | not null                       |
 | `updated_at`  | datetime | not null                       |
