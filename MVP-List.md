@@ -10,15 +10,20 @@ products from new and used, as well as their own craftmanship.
 
 ### **2. User creation and login(06/03/2021, 3 days)**
 * Users can sign up, sign in, log out
+* User need to be logged in to create a store, list a product and leave a review
 
-### **3. Shopping Cart and Product listing**
-* User can list products for sale
+### **3. Store and Product listing**
+* User can create a Store
+* User can list items for sale
+
+### **3. Shopping Cart and cart items**
+* A shopping cart is linked to a user
 * User can add products to his shopping cart
 
-### **4. Comments / Reviews**
-* User can write a comment or review in the product page
+### **5. Reviews**
+* User can write a review in the product page
 
-### **5. Search**
+### **6. Search**
 * Can search for a product by typing a keyword
 
-### **6. Production README**
+### **7. Production README**
