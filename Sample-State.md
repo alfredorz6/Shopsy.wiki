@@ -1,4 +1,5 @@
-``` {
+``` Javascript
+ {
     entities: {
 
       users: {
@@ -97,4 +98,4 @@
         id: 1
       }
     }
-  }    ```
+  }    
