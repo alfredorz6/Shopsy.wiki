@@ -92,6 +92,10 @@
           productId: 34,
         }
       },
+
+    ui: {},
+
+    errors: {},
       
     session: {
       currentUser: {
