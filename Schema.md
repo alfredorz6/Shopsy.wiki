@@ -8,13 +8,13 @@
 | `email`           | string   | not null, indexed, unique |
 | `name`            | string   | not null                  |
 | `password_digest` | string   | not null                  |
-| `ession_token`    | string   | not null, indexed, unique |
+| `session_token`   | string   | not null, indexed, unique |
 | `created_at`      | datetime | not null                  |
 | `updated_at`      | datetime | not null                  |
 * index on email, unique: true
 * index on session_token, unique: true
 
-### `store`
+### `stores`
 ***
 | Column        | Type     | Details                        |
 |---------------|----------|--------------------------------|
@@ -43,7 +43,7 @@
 * store_id references store
 * index on store_id,
 
-### `cart`
+### `carts`
 ***
 | Column       | Type     | Details                            |
 |--------------|----------|------------------------------------|
@@ -54,7 +54,7 @@
 * user_id references user
 * index on user_id
 
-### `cart_item`
+### `cart_items`
 ***
 | Column       | Type     | Details                        |
 |--------------|----------|--------------------------------|
