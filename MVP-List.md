@@ -9,7 +9,7 @@ products from new and used, as well as their own craftmanship.
 ### **1. Hosting in Heroku (06/02/2021 - 0 days)**
 
 ### **2. User creation and login (3 days)**
-* Users can sign up, sign in, log out
+* Users can create a user, sign in and log out
 * User need to be logged in to create a store, list a product and leave a review
 
 ### **3. Store and Product listing (2 days)**
