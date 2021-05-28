@@ -1,7 +1,9 @@
-Welcome to the Shopsy wiki!
-Shopsy is a clone of Etsy, a website to buy what you are looking for at the best prices
+**# Welcome to the Shopsy wiki!**
+Shopsy is a clone of Etsy, a website to buy what you are looking for at the best prices!
 
+### **Desing Documents:**
 * -[MVP List](https://github.com/alfredorz6/Shopsy/wiki/MVP-List)
 * -[Schema](https://github.com/alfredorz6/Shopsy/wiki/Schema)
 * -[Sample State](https://github.com/alfredorz6/Shopsy/wiki/Sample-State)
 * -[Backend routes](https://github.com/alfredorz6/Shopsy/wiki/Backend-Routes)
+* -[Frontend routes and components](https://github.com/alfredorz6/Shopsy/wiki/Frontend-routes-and-components)
