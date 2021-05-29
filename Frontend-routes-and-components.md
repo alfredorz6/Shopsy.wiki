@@ -17,7 +17,7 @@
 * `/login`
      - SessionForm
 
-* `/signup
+* `/signup`
      - SessionForm
 
 * `/store/:userId/new`
