@@ -15,25 +15,25 @@
      - `Footer`
 
 * `/login`
-     - SessionForm
+     - `SessionForm`
 
 * `/signup`
-     - SessionForm
+     - `SessionForm`
 
 * `/store/:userId/new`
-     - StoreCreationForm
+     - `StoreCreationForm`
 
 * `/products`
      * `ProductIndex`
-     * ProductsContainer
+     * `ProductsContainer`
      * `/products/:productId`
-          * ProductShow
+          * `ProductShow`
           * `ReviewContainer`
 
 * `/products/{searchInput}`
-     - SearchProducts
+     - `SearchProducts`
 
 * `/cart`
      - `CartContainer`
-     - CartShow
+     - `CartShow`
 
