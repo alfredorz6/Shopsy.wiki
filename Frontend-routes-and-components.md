@@ -8,7 +8,7 @@
        * Main Component
        * Footer
 
-### ** Frontend Routes:**
+### **Frontend Routes:**
 * `/`
      - `NavBar`
      - `Splash`
