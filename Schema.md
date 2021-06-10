@@ -43,28 +43,17 @@
 * store_id references store
 * index on store_id,
 
-### `carts`
-***
-| Column       | Type     | Details                            |
-|--------------|----------|------------------------------------|
-| `id`         | integer  | not null, primary key              |
-| `user_id`    | integer  | not null, indexed, foreign key     |
-| `created_at` | datetime | not null                           |
-| `updated_at` | datetime | not null                           |
-* user_id references user
-* index on user_id
-
 ### `cart_items`
 ***
 | Column       | Type     | Details                        |
 |--------------|----------|--------------------------------|
 | `id`         | integer  | not null, primary key          |
-| `cart_id`    | integer  | not null, indexed, foreign key |
+| `user_id`    | integer  | not null, indexed, foreign key |
 | `product_id` | integer  | not null, indexed, foreign key |
 | `created_at` | datetime | not null                       |
 | `updated_at` | datetime | not null                       |
-* cart_id references Cart
-* index on cart_id
+* user_id references Cart
+* index on user_id
 * product_id references Product
 * index on product_id
 
